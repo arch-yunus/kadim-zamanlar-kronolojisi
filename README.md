@@ -135,7 +135,6 @@ Bu proje, tarihin mülkiyetini akademik zümrelerden ve dogmatik otoritelerden a
 
 ETİN</sub>
 </p>
-<!-- /ARAT-DYNAMICS-BRAND -->
 
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
